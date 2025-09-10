@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(bimage11.jpg) ;
+    background-repeat: no-repeat ;
+}
+div{
+    width: 1200px;
+    height: 700px;
+background-image: url(bimage2.jpg) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 15px auto;
+}
+span{
+    color: #F19F00;
+}
+h2{
+    font-size: 45px;
+    padding-top: 10%;
+    padding-left: 10%;
+}
+p{
+  font-size: 14px ;  
+  padding-left: 10%;
+  padding-top: 2%;
+}
+button{
+  border: none;
+  border-radius: 20px;
+  padding: 6px;
+    background-color: #F19F00;
+    margin-top: 5%;
+    margin-left: 11% ;
+}
+a{
+    padding-left: 10%;
+}
